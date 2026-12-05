@@ -9,7 +9,7 @@ Ratings below are chess.com **rapid**.
 Reclaim the July 2023 peak.
 
 - Blunder check on every move ([rules-of-play.md](rules-of-play.md)).
-- Slow down: from 6.3 s/move to 12+ s/move. Move to 15|10.
+- Slow down: from 6.3 s/move to 12+ s/move on average. 10|0 with the clock checkpoints in rules-of-play, or 15|10.
 - Daily rated puzzles for accuracy, plus defensive themes (hanging pieces, mate threats against *my* king).
 - Review every rapid game.
 

@@ -14,9 +14,26 @@ Only then move.
 
 In 10|0 rapid I average **6.3 s per move** and lose with a **median 6.4 minutes still on my clock**. Time I don't use is wasted.
 
-- Target **12+ seconds per move** on average in rapid. Play 15|10 when possible: the increment removes the excuse to rush.
-- Spend 30 to 60 seconds on any move where a piece is captured, a check is given, or the position just changed a lot.
-- Flag-awareness: under 2 minutes, simplify and play safe moves.
+- Target **12+ seconds per move on average**, not on every move. 10|0 is fine; 15|10 helps if my games often go past move 50.
+- Spend time where it matters:
+
+| Kind of move | Time |
+|---|---|
+| Known opening moves, obvious recaptures | 2 to 5 s |
+| Normal middlegame moves | 15 to 20 s |
+| Critical moves: a capture, a check, a big change, or **when I'm winning** | 30 to 60 s |
+
+- **Clock checkpoints for 10|0.** Glance at the clock at these moves:
+
+| At move | I should have about |
+|---|---|
+| 10 | 9:00 |
+| 20 | 6:30 |
+| 30 | 4:00 |
+| 40 | 2:00 |
+
+  More time than the checkpoint means I'm playing too fast (the usual problem). Less means speed up on the easy moves.
+- Under 1 minute: simple safe moves, trade pieces.
 
 ## When I'm winning
 
