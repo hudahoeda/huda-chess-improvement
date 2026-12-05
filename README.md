@@ -43,4 +43,12 @@ python3 scripts/analyze.py                  # rebuild reports/latest.md and data
 .venv/bin/python scripts/engine_scan.py     # Stockfish on new games -> reports/engine.md
 ```
 
-Pick 1 or 2 games from the "Thrown wins to review" table in `reports/engine.md`, open them in chess.com Game Review, and write them up in `games/`. Then copy `log/_template.md` to `log/YYYY-MM.md`, fill it in from the report and the chess.com stats page (phase ratings: Openings / Tactics / Strategy / Endgames), and commit.
+## After a game
+
+```sh
+.venv/bin/python scripts/review_game.py <chess.com game link>   # every move with clock + key moments, ~2 min
+```
+
+Then chess.com Game Review for the explanations. Write it up in `games/` if it taught something.
+
+Monthly: pick 1 or 2 games from the "Thrown wins to review" table in `reports/engine.md`, open them in chess.com Game Review, and write them up in `games/`. Then copy `log/_template.md` to `log/YYYY-MM.md`, fill it in from the report and the chess.com stats page (phase ratings: Openings / Tactics / Strategy / Endgames), and commit.

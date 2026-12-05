@@ -20,8 +20,8 @@
   },
   "chess_rapid": {
     "last": {
-      "rating": 1152,
-      "date": 1796116682,
+      "rating": 1140,
+      "date": 1796456214,
       "rd": 66
     },
     "best": {
@@ -31,7 +31,7 @@
     },
     "record": {
       "win": 1058,
-      "loss": 985,
+      "loss": 986,
       "draw": 102
     }
   },
