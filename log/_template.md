@@ -17,6 +17,12 @@ Phase ratings, rapid 90 days (chess.com Stats page):
 
 Puzzle rating:
 
+Engine (`reports/engine.md`, rapid):
+
+| Blunders per game | Thrown wins | Losses that were winning | Blunders under 5 s |
+|---|---|---|---|
+| | | | |
+
 ## Did I follow the plan?
 
 - [ ] Puzzles most days

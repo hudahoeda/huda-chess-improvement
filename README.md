@@ -23,14 +23,24 @@ Long-term training repo for chess.com account `hudahoeda`.
 | [games/](games/README.md) | Write-ups of instructive games, mostly "was winning, then lost" |
 | [log/](log/) | One file per month: numbers, what worked, what to change |
 | [reports/latest.md](reports/latest.md) | Generated stats report (do not edit by hand) |
+| [reports/engine.md](reports/engine.md) | Stockfish report: blunders, thrown wins, time spent on blunders, games to review |
+| `data/engine/evals.jsonl` | Cached Stockfish evaluations, one line per game |
 | `data/ratings_monthly.csv` | Month-end rating per time class, all history |
 | `data/archives/` | Raw game downloads (gitignored, re-fetch any time) |
+
+## Setup (once)
+
+```sh
+brew install stockfish
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+```
 
 ## Monthly routine (first weekend of the month)
 
 ```sh
-python3 scripts/fetch_games.py      # download new games from chess.com
-python3 scripts/analyze.py          # rebuild reports/latest.md and data/ratings_monthly.csv
+python3 scripts/fetch_games.py              # download new games from chess.com
+python3 scripts/analyze.py                  # rebuild reports/latest.md and data/ratings_monthly.csv
+.venv/bin/python scripts/engine_scan.py     # Stockfish on new games -> reports/engine.md
 ```
 
-Then copy `log/_template.md` to `log/YYYY-MM.md`, fill it in from the report and the chess.com stats page (phase ratings: Openings / Tactics / Strategy / Endgames), and commit.
+Pick 1 or 2 games from the "Thrown wins to review" table in `reports/engine.md`, open them in chess.com Game Review, and write them up in `games/`. Then copy `log/_template.md` to `log/YYYY-MM.md`, fill it in from the report and the chess.com stats page (phase ratings: Openings / Tactics / Strategy / Endgames), and commit.

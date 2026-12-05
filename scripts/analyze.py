@@ -18,9 +18,8 @@ ARCH = ROOT / "data" / "archives"
 TZ = timezone(timedelta(hours=7))  # WIB (Jakarta)
 SESSION_GAP = 45 * 60  # seconds between games that still count as one session
 
-args = [a for a in sys.argv[1:] if not a.startswith("--")]
-USER = (args[0] if args else "hudahoeda").lower()
-MONTHS = int(sys.argv[sys.argv.index("--months") + 1]) if "--months" in sys.argv else 12
+USER = "hudahoeda"
+MONTHS = 12
 
 CLK = re.compile(r"\[%clk (\d+):(\d+):([\d.]+)\]")
 DRAWS = {"agreed", "repetition", "stalemate", "insufficient", "50move", "timevsinsufficient"}
@@ -129,7 +128,19 @@ def tilt_section(gs, label) -> list[str]:
     return out
 
 
+def parse_args() -> None:
+    global USER, MONTHS
+    argv = sys.argv[1:]
+    if "--months" in argv:
+        i = argv.index("--months")
+        MONTHS = int(argv[i + 1])
+        del argv[i:i + 2]
+    if argv:
+        USER = argv[0].lower()
+
+
 def main() -> None:
+    parse_args()
     games = load_games()
     rated = [g for g in games if g["rated"]]
     stats = json.loads((ROOT / "data" / "stats.json").read_text())
